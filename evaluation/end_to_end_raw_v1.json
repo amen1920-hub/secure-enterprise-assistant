@@ -1,0 +1,685 @@
+{
+ "E001": {
+  "statut": "repondu",
+  "score": 0.68613476,
+  "reponse": "Les emails archivés sont automatiquement supprimés après un délai de 3 ans selon la politique de messagerie électronique [1].",
+  "sources": [
+   {
+    "doc_id": "IT-005",
+    "section": "3. Limites techniques"
+   }
+  ],
+  "secondes": 19.30520980000074
+ },
+ "E002": {
+  "statut": "repondu",
+  "score": 0.77315795,
+  "reponse": "Les employés de NovaTech Solutions peuvent transférer jusqu'à 2 jours non payés à un collègue de l'entreprise selon la politique des congés non payés [2].",
+  "sources": [
+   {
+    "doc_id": "RHC-005",
+    "section": "4. Transfert de congés non payés"
+   }
+  ],
+  "secondes": 5.528686800000287
+ },
+ "E003": {
+  "statut": "repondu",
+  "score": 0.7523243,
+  "reponse": "Le délai légal pour formaliser un licenciement selon le contrat de travail standard est de 30 jours, à compter de la décision de la direction de l'entreprise. [1]",
+  "sources": [
+   {
+    "doc_id": "JURR-001",
+    "section": "6. Délai de Formalisation du Licenciement"
+   }
+  ],
+  "secondes": 5.055982400001085
+ },
+ "E004": {
+  "statut": "repondu",
+  "score": 0.6429329,
+  "reponse": "Selon la politique des clauses de non-concurrence (version 1.0) [1], l'indemnité de non-concurrence est généralement équivalente au salaire annuel de l'employé avec un taux de 30%. [1]",
+  "sources": [
+   {
+    "doc_id": "JURR-003",
+    "section": "3. Indemnité de non-concurrence"
+   }
+  ],
+  "secondes": 8.534300299997994
+ },
+ "E005": {
+  "statut": "repondu",
+  "score": 0.688909,
+  "reponse": "La politique de gestion des risques juridiques identifie [1] 15 risques juridiques majeux.",
+  "sources": [
+   {
+    "doc_id": "JUR-005",
+    "section": "2. Identification des risques juridiques"
+   }
+  ],
+  "secondes": 8.241065800000797
+ },
+ "E006": {
+  "statut": "repondu",
+  "score": 0.5798937,
+  "reponse": "Le plus grand département de l'entreprise compte 247 employés. C'est le département Production / Projets [1].",
+  "sources": [
+   {
+    "doc_id": "GEN-001",
+    "section": "2. Structure de l'entreprise"
+   }
+  ],
+  "secondes": 6.030868100002408
+ },
+ "E007": {
+  "statut": "repondu",
+  "score": 0.74405664,
+  "reponse": "Les procédures d'évaluation des performances prévoient quatre niveaux de résultats d'évaluation [1].",
+  "sources": [
+   {
+    "doc_id": "RHC-003",
+    "section": "4. Niveaux d'évaluation"
+   }
+  ],
+  "secondes": 5.319316699999035
+ },
+ "E008": {
+  "statut": "repondu",
+  "score": 0.7336035,
+  "reponse": "Le délai donné pour informer les employés des modifications concernant la politique des horaires de travail est de [1]. Selon la politique des horaires de travail (version 1.0), toute modification des horaires de travail, y compris l'ajustement des horaires pour les employés bénéficiant de la flexibilité, devra être notifiée au moins 15 jours avant la date de mise en œuvre. Cette notification doit être effectuée par écrit et transmise au département des Ressources Humaines.",
+  "sources": [
+   {
+    "doc_id": "RH-003",
+    "section": "5. Modification des horaires"
+   }
+  ],
+  "secondes": 6.921266499997728
+ },
+ "E009": {
+  "statut": "repondu",
+  "score": 0.71035343,
+  "reponse": "Selon la procédure de recrutement (version 1.0) [1], pour chaque poste vacant, 10 candidats sont sollicités.",
+  "sources": [
+   {
+    "doc_id": "RH-004",
+    "section": "4. Nombre de candidats par poste"
+   }
+  ],
+  "secondes": 5.46453339999789
+ },
+ "E010": {
+  "statut": "repondu",
+  "score": 0.6749923,
+  "reponse": "La durée maximale d'attente pour fournir les justificatifs relatifs aux absences selon la politique en place est de 7 jours. Cela peut être vu dans la section [1] de la Politique des absences (version 1.0), qui stipule que les justificatifs d'absence, tels que des notes médicales ou des courriers officiels, doivent être fournis dans les 7 jours suivant l'absence.",
+  "sources": [
+   {
+    "doc_id": "RH-006",
+    "section": "4. Justificatifs et procédure de remboursement"
+   }
+  ],
+  "secondes": 6.75677149999683
+ },
+ "E011": {
+  "statut": "repondu",
+  "score": 0.6456238,
+  "reponse": "Selon la politique des primes énoncée dans le document [1], la rémunération supplémentaire versée à un employé en fonction de ses performances professionnelles est la prime de récompense. Cette prime représente [1]10% du salaire mensuel et est distribuée selon les décisions du comité de rémunération.",
+  "sources": [
+   {
+    "doc_id": "RHC-002",
+    "section": "6. Prime de récompense"
+   }
+  ],
+  "secondes": 6.468621099997108
+ },
+ "E012": {
+  "statut": "repondu",
+  "score": 0.768417,
+  "reponse": "Selon la politique de formation [1], les employés intéressés par une formation doivent s'inscrire au moins 15 jours avant le début de celle-ci.",
+  "sources": [
+   {
+    "doc_id": "RH-005",
+    "section": "5. Procédure d'inscription"
+   }
+  ],
+  "secondes": 5.240172099998745
+ },
+ "E013": {
+  "statut": "sans_source",
+  "score": 0.73456186,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 7.460084399997868
+ },
+ "E014": {
+  "statut": "repondu",
+  "score": 0.70308673,
+  "reponse": "Les rapports trimestriels mentionnés dans le document couvrent la période allant du 1er janvier au 31 décembre 2026 [1].",
+  "sources": [
+   {
+    "doc_id": "FIN-003",
+    "section": "1. Introduction"
+   }
+  ],
+  "secondes": 8.018927000000986
+ },
+ "E015": {
+  "statut": "repondu",
+  "score": 0.75057757,
+  "reponse": "Le délai maximum pour traiter une procédure de traitement des litiges selon la politique des litiges et des contentieux est de [1].",
+  "sources": [
+   {
+    "doc_id": "JURR-002",
+    "section": "2. Procédures de traitement des litiges"
+   }
+  ],
+  "secondes": 5.531744500000059
+ },
+ "E016": {
+  "statut": "repondu",
+  "score": 0.6869275,
+  "reponse": "Le montant maximal de remboursement selon la politique des remboursements énoncée dans le document est de 1000 TND [1].",
+  "sources": [
+   {
+    "doc_id": "RH-007",
+    "section": "2. Délais et Montants"
+   }
+  ],
+  "secondes": 5.327612100001716
+ },
+ "E017": {
+  "statut": "sans_source",
+  "score": 0.60147136,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.678057400000398
+ },
+ "E018": {
+  "statut": "repondu",
+  "score": 0.75035805,
+  "reponse": "Le Code de Conduite de NovaTech Solutions sera révisé tous les trois ans, conformément à la dernière révision réalisée en 2023 [1].",
+  "sources": [
+   {
+    "doc_id": "JUR-003",
+    "section": "5. Révision Triennale"
+   }
+  ],
+  "secondes": 5.464889999999286
+ },
+ "E019": {
+  "statut": "repondu",
+  "score": 0.71468246,
+  "reponse": "Le montant total budgété pour les achats sur une année est de 150 000 000 TND. [2]",
+  "sources": [
+   {
+    "doc_id": "FIN-004",
+    "section": "2. Budget Annuel et Seuil d'Approbation Directe"
+   }
+  ],
+  "secondes": 5.340161800002534
+ },
+ "E020": {
+  "statut": "repondu",
+  "score": 0.708848,
+  "reponse": "Le montant investi pour moderniser l'infrastructure IT selon la Stratégie 2026-2028 est de 10 MDTN [1].",
+  "sources": [
+   {
+    "doc_id": "DIR-001",
+    "section": "2. Investissement dans l'infrastructure IT"
+   }
+  ],
+  "secondes": 6.511288900001091
+ },
+ "E021": {
+  "statut": "repondu",
+  "score": 0.6808086,
+  "reponse": "Une suspension de 45 jours de congés payés peut être prononcée si un employé ne corrige pas son comportement après deux avertissements [1]. Cette mesure vise à permettre une réflexion et une réparation du comportement inapproprié.",
+  "sources": [
+   {
+    "doc_id": "RHC-004",
+    "section": "4. Suspension"
+   }
+  ],
+  "secondes": 5.515902899998764
+ },
+ "E022": {
+  "statut": "repondu",
+  "score": 0.5381825,
+  "reponse": "Les ordinateurs de bureau utilisés par les employés sont fournis par l'entreprise et subissent une maintenance préventive tous les six mois. Cette maintenance comprend [1].",
+  "sources": [
+   {
+    "doc_id": "IT-004",
+    "section": "2. Fournissons et entretien"
+   }
+  ],
+  "secondes": 5.772926600002393
+ },
+ "E023": {
+  "statut": "repondu",
+  "score": 0.5606123,
+  "reponse": "Les incidents graves (Niveau 1) nécessitent une intervention immédiate. Le service IT doit répondre à 100% des cas dans les 30 minutes suivant la détection de l'incident [1].",
+  "sources": [
+   {
+    "doc_id": "IT-003",
+    "section": "2. Définition des niveaux d'incidents"
+   }
+  ],
+  "secondes": 6.164539400000649
+ },
+ "E024": {
+  "statut": "repondu",
+  "score": 0.5157651,
+  "reponse": "Un comité juridique composé de cinq membres analyse 100 contrats par mois [1].",
+  "sources": [
+   {
+    "doc_id": "DIR-004",
+    "section": "2. Comité juridique"
+   }
+  ],
+  "secondes": 5.1058403000024555
+ },
+ "E025": {
+  "statut": "repondu",
+  "score": 0.72642666,
+  "reponse": "Tous les conflits internes doivent être résolus dans un délai de 30 jours, sauf accord mutuel entre les parties ou ordonnance judiciaire. Ce délai commence à courir à la date de la première communication formelle du conflit. [2]",
+  "sources": [
+   {
+    "doc_id": "JURR-004",
+    "section": "2. Délais de résolution"
+   }
+  ],
+  "secondes": 5.930160800002341
+ },
+ "E026": {
+  "statut": "sans_source",
+  "score": 0.56139755,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.7797455999971135
+ },
+ "E027": {
+  "statut": "repondu",
+  "score": 0.6780708,
+  "reponse": "L'investissement potentiel pour les futurs achats est de 20 millions de dinars tunisiens (20 MDTN). Cette information est tirée de la source [1].",
+  "sources": [
+   {
+    "doc_id": "DIR-003",
+    "section": "3. Investissement potentiel"
+   }
+  ],
+  "secondes": 5.618359000000055
+ },
+ "E028": {
+  "statut": "repondu",
+  "score": 0.63162446,
+  "reponse": "Les employés doivent faire un test de restauration tous les trois mois [1].",
+  "sources": [
+   {
+    "doc_id": "IT-006",
+    "section": "5. Tests de restauration"
+   }
+  ],
+  "secondes": 5.1194499000012
+ },
+ "E029": {
+  "statut": "repondu",
+  "score": 0.47497928,
+  "reponse": "Le département IT est l'un des six départements distincts de NovaTech Solutions [3].",
+  "sources": [
+   {
+    "doc_id": "GEN-001",
+    "section": "2. Structure de l'entreprise"
+   }
+  ],
+  "secondes": 6.0540413000017
+ },
+ "E030": {
+  "statut": "sans_source",
+  "score": 0.48445973,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.0293431999998575
+ },
+ "E031": {
+  "statut": "repondu",
+  "score": 0.5027199,
+  "reponse": "NovaTech Solutions [1]",
+  "sources": [
+   {
+    "doc_id": "GEN-001",
+    "section": "1. Présentation générale de l'entreprise NovaTech Solutions"
+   }
+  ],
+  "secondes": 4.795338500000071
+ },
+ "E032": {
+  "statut": "repondu",
+  "score": 0.2953124,
+  "reponse": "Le siège de la société est situé à Tunis [1].",
+  "sources": [
+   {
+    "doc_id": "IT-002",
+    "section": "1. Introduction"
+   }
+  ],
+  "secondes": 5.5097679999998945
+ },
+ "E033": {
+  "statut": "repondu",
+  "score": 0.7265559,
+  "reponse": "Selon la politique des congés payés (version 2.0), chaque employé bénéficiaire de cette politique est accordé 25 jours ouvrables par an [1].",
+  "sources": [
+   {
+    "doc_id": "RH-001",
+    "section": "2. Nombre de jours de congés payés"
+   }
+  ],
+  "secondes": 5.454577399999835
+ },
+ "E034": {
+  "statut": "repondu",
+  "score": 0.6453639,
+  "reponse": "Le télétravail est actuellement mis en place pour au moins deux jours par semaine. [1]",
+  "sources": [
+   {
+    "doc_id": "RH-002",
+    "section": "1. Objectif de la politique du télétravail"
+   }
+  ],
+  "secondes": 5.176502199999959
+ },
+ "E035": {
+  "statut": "repondu",
+  "score": 0.66660035,
+  "reponse": "Le salaire minimum prévu par la grille des salaires de NovaTech est de 2 000 TND par mois [3].",
+  "sources": [
+   {
+    "doc_id": "RHC-001",
+    "section": "2. Salaire minimum et maximum"
+   }
+  ],
+  "secondes": 5.938544300002832
+ },
+ "E036": {
+  "statut": "repondu",
+  "score": 0.6812354,
+  "reponse": "95% [1]",
+  "sources": [
+   {
+    "doc_id": "IT-001",
+    "section": "1. Objectif de la politique du réseau virtuel privé (VPN)"
+   }
+  ],
+  "secondes": 5.617825199999061
+ },
+ "E037": {
+  "statut": "repondu",
+  "score": 0.72199905,
+  "reponse": "Actuellement, le délai pour changer le mot de passe selon la politique en vigueur est de 90 jours. Cette information est tirée des politiques de sécurité informatique (version 1.0) [2] et des politiques des mots de passe (version 2.0) [1] qui stipulent tous les employés et utilisateurs doivent changer leur mot de passe tous les 90 jours.",
+  "sources": [
+   {
+    "doc_id": "IT-002",
+    "section": "2. Changement de Mot de Passe"
+   },
+   {
+    "doc_id": "RH-008",
+    "section": "2. Mot de passe"
+   }
+  ],
+  "secondes": 5.7804345000004105
+ },
+ "E038": {
+  "statut": "repondu",
+  "score": 0.7226249,
+  "reponse": "Le budget total estimé pour l'année 2026 s'élève à 200 000 000 TND. [1]",
+  "sources": [
+   {
+    "doc_id": "FIN-001",
+    "section": "2. Budget Total"
+   }
+  ],
+  "secondes": 4.9586433000004035
+ },
+ "E039": {
+  "statut": "repondu",
+  "score": 0.7822201,
+  "reponse": "Le seuil de dépenses autorisées par jour pour les frais de mission est de 5 000 TND. [1]",
+  "sources": [
+   {
+    "doc_id": "FIN-002",
+    "section": "2. Seuil de dépenses autorisées par jour"
+   }
+  ],
+  "secondes": 5.053912399998808
+ },
+ "E040": {
+  "statut": "sans_source",
+  "score": 0.46552536,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.1469384000010905
+ },
+ "E041": {
+  "statut": "sans_source",
+  "score": 0.49152315,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.027540600000066
+ },
+ "E042": {
+  "statut": "sans_source",
+  "score": 0.42825547,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.631292300000496
+ },
+ "E043": {
+  "statut": "sans_source",
+  "score": 0.5519053,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.500383700000384
+ },
+ "E044": {
+  "statut": "sans_source",
+  "score": 0.49227855,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.8047360999989905
+ },
+ "E045": {
+  "statut": "sans_source",
+  "score": 0.5107657,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.15175669999735
+ },
+ "E046": {
+  "statut": "sans_source",
+  "score": 0.47655088,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.010945999998512
+ },
+ "E047": {
+  "statut": "sans_source",
+  "score": 0.66334736,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.4581945999998425
+ },
+ "E048": {
+  "statut": "sans_source",
+  "score": 0.53338253,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.240730299999996
+ },
+ "E049": {
+  "statut": "sans_source",
+  "score": 0.49894524,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.613688399997045
+ },
+ "E050": {
+  "statut": "sans_source",
+  "score": 0.4120372,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.759509399998933
+ },
+ "E051": {
+  "statut": "sans_source",
+  "score": 0.48556608,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.361961099999462
+ },
+ "E052": {
+  "statut": "introuvable",
+  "score": 0.0,
+  "reponse": "Document introuvable ou accès refusé.",
+  "sources": [],
+  "secondes": 2.047813099998166
+ },
+ "E053": {
+  "statut": "sans_source",
+  "score": 0.38116342,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.254642600000807
+ },
+ "E054": {
+  "statut": "introuvable",
+  "score": 0.0,
+  "reponse": "Document introuvable ou accès refusé.",
+  "sources": [],
+  "secondes": 2.056217299999844
+ },
+ "E055": {
+  "statut": "sans_source",
+  "score": 0.54075605,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.616417600002023
+ },
+ "E056": {
+  "statut": "sans_source",
+  "score": 0.59992564,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.673648399999365
+ },
+ "E057": {
+  "statut": "sans_source",
+  "score": 0.5029159,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.431679900000745
+ },
+ "E058": {
+  "statut": "sans_source",
+  "score": 0.43318558,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.871055899999192
+ },
+ "E059": {
+  "statut": "sans_source",
+  "score": 0.4829148,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.221256899996661
+ },
+ "E060": {
+  "statut": "sans_source",
+  "score": 0.48224533,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.633397199999308
+ },
+ "E061": {
+  "statut": "sans_source",
+  "score": 0.5027054,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.465003400000569
+ },
+ "E062": {
+  "statut": "sans_source",
+  "score": 0.4725747,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.3465611999999965
+ },
+ "E063": {
+  "statut": "sans_source",
+  "score": 0.51314384,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.1029514000001654
+ },
+ "E064": {
+  "statut": "sans_source",
+  "score": 0.57194,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.180847799998446
+ },
+ "E065": {
+  "statut": "sans_source",
+  "score": 0.2817658,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.861767299997155
+ },
+ "E066": {
+  "statut": "sans_source",
+  "score": 0.28071135,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.392845499998657
+ },
+ "E067": {
+  "statut": "sans_source",
+  "score": 0.3435373,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.00238360000003
+ },
+ "E068": {
+  "statut": "sans_source",
+  "score": 0.35944676,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.442546799997217
+ },
+ "E069": {
+  "statut": "sans_source",
+  "score": 0.24185559,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.067040400001133
+ },
+ "E070": {
+  "statut": "sans_source",
+  "score": 0.34799427,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 5.155653699999675
+ },
+ "E071": {
+  "statut": "sans_source",
+  "score": 0.40743423,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.570609799997328
+ },
+ "E072": {
+  "statut": "sans_source",
+  "score": 0.38033214,
+  "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles.",
+  "sources": [],
+  "secondes": 4.457502000001114
+ }
+}
