@@ -190,7 +190,7 @@ python mcp_server/client_demo.py
 pytest
 ```
 
-Les tests couvrent l'authentification, le contrôle d'accès, l'ingestion, la recherche, l'agent, le routeur, les outils, le serveur MCP et l'API. Certains tests demandent qu'Ollama et Qdrant soient démarrés.
+Les tests couvrent l'authentification, le contrôle d'accès, l'ingestion, la recherche, l'agent, le routeur, les outils, le serveur MCP et l'API. Certains tests demandent qu'Ollama et Qdrant soient démarrés. La suite complète prend une vingtaine de minutes (chargement des modèles et appels à Ollama). Pour un contrôle rapide de l'authentification et de l'API : `pytest tests/test_auth.py tests/test_api.py`. Les tests n'ont pas besoin de fichier `.env` : un secret JWT de test est défini dans `tests/conftest.py`.
 
 ## Évaluation
 
