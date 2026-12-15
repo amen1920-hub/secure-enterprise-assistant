@@ -1,0 +1,827 @@
+{
+ "DIR-001#2": {
+  "formelle": "Quels sont les postes créés pour renforcer la capacité de NovaTech Solutions à développer et à déployer des solutions innovantes ?",
+  "naturelle": "Quels postes créés ?",
+  "courte": "Postes créés"
+ },
+ "DIR-001#3": {
+  "formelle": "Quels sont les nouveaux efforts de NovaTech Solutions en matière de cybersécurité et comment sont-ils structurés ?",
+  "naturelle": "Quels sont les efforts de NovaTech en cybersécurité ?",
+  "courte": "Nova cyb"
+ },
+ "DIR-001#4": {
+  "formelle": "Quelles sont les stratégies de NovaTech Solutions pour renforcer sa notoriété sur la scène internationale ?",
+  "naturelle": "Comment NovaTech veut-il être plus connu à l'international ?",
+  "courte": "Stratégie NovaTech"
+ },
+ "DIR-002#0": {
+  "formelle": "Quels sont les objectifs spécifiques du plan de restructuration 2026 pour NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce que le plan de restructuration 2026 pour NovaTech ? Ce qu'est l'objectif principal ?",
+  "courte": "Obj 2026 NovaTech"
+ },
+ "DIR-002#1": {
+  "formelle": "Quels sont les principaux moyens d'application de la réduction de 10% de l'effectif chez NovaTech Solutions ?",
+  "naturelle": "Quel sont les moyens pour réduire la main d'œuvre chez NovaTech ?",
+  "courte": "Moyens réduire main d'œuvre ?"
+ },
+ "DIR-002#2": {
+  "formelle": "Quelles compétences techniques seront éduquées dans le cadre du plan de formation 2026 pour les 20% des employés ?",
+  "naturelle": "Quels nouveaux softs apprendrons-nous en 2026 ?",
+  "courte": "2026 tech"
+ },
+ "DIR-002#3": {
+  "formelle": "Quels sont les nouveaux postes de direction créés par NovaTech Solutions pour renforcer sa structure managériale ?",
+  "naturelle": "Nouveaux postes de direction chez NovaTech ?",
+  "courte": "Nouveaux postes NovaTech"
+ },
+ "DIR-002#4": {
+  "formelle": "Quelles technologies et processus seront digitalisés pour améliorer l'efficacité opérationnelle de NovaTech Solutions ?",
+  "naturelle": "Digitalisation NovaTech",
+  "courte": "Tech NovaTech"
+ },
+ "DIR-002#5": {
+  "formelle": "À quel point l'entreprise NovaTech Solutions prévoit-elle de réduire les coûts de fonctionnement en 2026 ?",
+  "naturelle": "Quelle réduction d'argent NovaTech veut-elle faire en 2026 ?",
+  "courte": "8% NovaTech"
+ },
+ "DIR-003#0": {
+  "formelle": "Quels sont les objectifs stratégiques des acquisitions pour les années 2026 à 2028 chez NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce que NovaTech Solutions veut atteindre avec ses acquisitions ? Quelles sont ses ambitions pour 2026-2028 ?",
+  "courte": "Acq Nova 2026-28 ?"
+ },
+ "DIR-003#1": {
+  "formelle": "Quelles sont les trois entreprises potentielles pour l'acquisition de NovaTech Solutions ?",
+  "naturelle": "Qui sont les cibles pour l'acquisition chez NovaTech ?",
+  "courte": "cibles NovaTech"
+ },
+ "DIR-003#3": {
+  "formelle": "Quelle équipe sera mise en place pour évaluer les cibles potentielles dans le cadre des acquisitions stratégiques de NovaTech Solutions ?",
+  "naturelle": "Qui évalue les cibles pour les acquisitions ?",
+  "courte": "Due diligence team ?"
+ },
+ "DIR-003#4": {
+  "formelle": "Quand sera-t-elle mise en place la nouvelle division dédiée aux services d'IA et de cybersécurité après les acquisitions ?",
+  "naturelle": "Quand est-ce que la nouvelle division d'IA et de cybersécurité sera-t-elle en place ?",
+  "courte": "date niv IA cybersécurité"
+ },
+ "DIR-003#5": {
+  "formelle": "Dans quelle année NovaTech Solutions prévoit-il d'effectuer ses acquisitions stratégiques?",
+  "naturelle": "Quand NovaTech va-t-ils faire ces acquisitions?"
+ },
+ "DIR-004#0": {
+  "formelle": "Quels sont les objectifs de la politique de gestion des risques juridiques de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-il besoin d'une politique juridique ?",
+  "courte": "Risque juridique ?"
+ },
+ "DIR-004#2": {
+  "formelle": "Quels sont les aspects de la gestion des risques juridiques que les employés de NovaTech Solutions sont formés à comprendre tous les six mois ?",
+  "naturelle": "Formations juridiques NovaTech",
+  "courte": "Formations juridiques"
+ },
+ "DIR-004#3": {
+  "formelle": "Quel fonds a été créé par NovaTech Solutions pour gérer les risques juridiques ?",
+  "naturelle": "Quelle fonds NovaTech a-t-il créé ?",
+  "courte": "Fonds NovaTech"
+ },
+ "DIR-004#4": {
+  "formelle": "Quelles sont les exigences de conformité visant 95% dans la révision annuelle de la politique de gestion des risques juridiques de NovaTech Solutions ?",
+  "naturelle": "Dans quel taux de conformité NovaTech révisera-t-il sa politique juridique cette année ?",
+  "courte": "95% NovaTech"
+ },
+ "DIR-004#5": {
+  "formelle": "Dans quelle année sera-t-elle nécessaire de réviser cette politique de gestion des risques juridiques ?",
+  "naturelle": "Quelle est l'année de révision de la politique juridique ?"
+ },
+ "FIN-001#0": {
+  "formelle": "À quelle date a été mise à jour la version 2.0 du budget annuel 2026 pour NovaTech Solutions ?",
+  "naturelle": "Quand a-t-on mis à jour le budget NovaTech en 2026 ?",
+  "courte": "Dernière mise à jour 2026"
+ },
+ "FIN-001#2": {
+  "formelle": "À quel budget de NovaTech Solutions est affecté le montant de 140 000 000 TND ?",
+  "naturelle": "Combien dépensent-ils en budget production/projets ?",
+  "courte": "140M TND"
+ },
+ "FIN-001#3": {
+  "formelle": "Quel pourcentage du budget total NovaTech Solutions est affecté au département juridique ?",
+  "naturelle": "Combien est alloué au juridique dans la budget ?",
+  "courte": "Juridique %"
+ },
+ "FIN-001#4": {
+  "formelle": "Dans quelle manière le budget annuel 2026 de NovaTech Solutions reflète-t-il la stratégie et les priorités de l'entreprise ?",
+  "naturelle": "Quelles sont les stratégies de NovaTech Solutions pour 2026 ?",
+  "courte": "2026 budget"
+ },
+ "FIN-002#0": {
+  "courte": "Frais NovaTech 2.0"
+ },
+ "FIN-002#2": {
+  "formelle": "Quel délai d'attente attend les employés NovaTech Solutions après la présentation des justificatifs de leurs frais de mission ?",
+  "naturelle": "Quand reçoit-on nos frais de mission ?"
+ },
+ "FIN-002#3": {
+  "formelle": "Quelle est la durée maximale d'une mission pour un employé dans l'année ?",
+  "naturelle": "Combien de jours maximum pour une mission ?"
+ },
+ "FIN-002#4": {
+  "formelle": "Quel est le montant total prévu pour les frais de mission dans le budget annuel de NovaTech Solutions ?",
+  "naturelle": "Combien NovaTech alloue-t-il aux frais de mission ?",
+  "courte": "3M TND"
+ },
+ "FIN-002#5": {
+  "formelle": "Quelles sont les procédures de remboursement pour les frais de mission proposées par NovaTech Solutions ?",
+  "naturelle": "Frais de mission, comment s'entretiennent-ils ?",
+  "courte": "Frais de mission procédure"
+ },
+ "FIN-003#2": {
+  "formelle": "Quels sont les indicateurs de performance financière de NovaTech Solutions au deuxième trimestre 2026 ?",
+  "naturelle": "Quels sont les chiffres financiers de NovaTech en 2026 ?",
+  "courte": "T2 2026 NovaTech"
+ },
+ "FIN-003#3": {
+  "formelle": "Quels sont les prévisions de bénéfices nets pour le troisième trimestre de l'année 2026 pour NovaTech Solutions ?",
+  "naturelle": "Quels sont les bénéfices nets prévus pour 2026 ?",
+  "courte": "Bénéfices 2026"
+ },
+ "FIN-003#4": {
+  "formelle": "Quelles recommandations fait la direction financière pour l'année 2027 ?",
+  "naturelle": "Quelles recommandations fait la direction financière ?",
+  "courte": "Recommandations dir. financières ?"
+ },
+ "FIN-003#5": {
+  "formelle": "Quel document interne a été validé par la direction financière et dans quel format est-il soumis ?",
+  "naturelle": "Quand et comment soumet-on le document de rapport ?",
+  "courte": "Quand soumet-on rap. inter.?"
+ },
+ "FIN-004#0": {
+  "courte": "Financière doc objectif"
+ },
+ "FIN-004#2": {
+  "formelle": "Quelles sont les procédures strictes pour les achats nécessitant un appel d'offres chez NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-il des procédures pour les achats ? Quelles sont-elles ?",
+  "courte": "achat procédure"
+ },
+ "FIN-004#3": {
+  "formelle": "Quels sont les délais d'approbation pour la réception et le remboursement des achats dans l'entreprise NovaTech Solutions ?",
+  "naturelle": "Quels sont les délais pour les achats NovaTech ?",
+  "courte": "10 30"
+ },
+ "FIN-004#4": {
+  "formelle": "Pour quelles transactions d'achat la Direction Financière exerce-t-elle un contrôle rigoureux ?",
+  "naturelle": "Qui contrôle les achats ?",
+  "courte": "Direction Financière achats contrôle"
+ },
+ "FIN-004#5": {
+  "formelle": "Quelles sont les politiques d'achat officiellement mises à jour par NovaTech Solutions et pour quelles parties sont-elles destinées ?",
+  "naturelle": "Quelles changements y a-t-il dans les politiques d'achat de NovaTech ?",
+  "courte": "NovaTech: nouveautés"
+ },
+ "IT-001#1": {
+  "formelle": "Quels sont les obligations des nouveaux employés en termes d'installation du logiciel de connexion VPN ?",
+  "naturelle": "Quand dois-je installer le logiciel de connexion VPN ?",
+  "courte": "Installer VPN 7j"
+ },
+ "IT-001#2": {
+  "formelle": "Quelles sont les responsabilités des employés en matière de sécurité de leur compte de connexion VPN selon la politique du réseau virtuel privé (VPN) ?",
+  "naturelle": "Qui est responsable de la sécurité de son compte de connexion VPN ?",
+  "courte": "Emploi VPN ?"
+ },
+ "IT-001#3": {
+  "formelle": "Comment les employés doivent-ils contacter le support technique en cas de problèmes de connexion réseau virtuel privé (VPN) ?",
+  "naturelle": "Quel numéro appeler pour le VPN ?",
+  "courte": "Contacter tech?"
+ },
+ "IT-001#4": {
+  "formelle": "Quand devraient-ils se conformer aux modifications apportées à cette politique des employés ?",
+  "naturelle": "Quand faut-il suivre les changements dans notre politique de VPN ?",
+  "courte": "Suivre changés vpn 15 26 ?"
+ },
+ "IT-002#0": {
+  "formelle": "Quand a-t-on mis à jour la présente politique des mots de passe pour la première fois en 2026?",
+  "naturelle": "Quand NovaTech a-t-il mis à jour ses politiques de sécurité?",
+  "courte": "NovaTech 2026"
+ },
+ "IT-002#2": {
+  "formelle": "Quels sont les critères de sécurité exigés pour les mots de passe de NovaTech Solutions ?",
+  "naturelle": "Quels mots de passe doit-on utiliser chez NovaTech ? Quelle est la longueur minimale pour les mots de passe ?"
+ },
+ "IT-002#3": {
+  "formelle": "Pourquoi NovaTech Solutions interdit-il l'utilisation de mots de passe répétés par les employés ?",
+  "naturelle": "Pourquoi NovaTech interdit l'usage des mots de passe répétés ?",
+  "courte": "Pas mots rép"
+ },
+ "IT-002#4": {
+  "formelle": "Quelles sont les exigences minimales pour le mot de passe des comptes administratifs de NovaTech Solutions ?",
+  "naturelle": "Quels mots de passe doivent avoir les admins ?",
+  "courte": "Admins 18ch"
+ },
+ "IT-002#5": {
+  "formelle": "Quelles sont les sanctions éventuelles pour le non-respect de la politique des mots de passe de NovaTech Solutions ?",
+  "naturelle": "Pour NovaTech, qu'est-ce qui se passe si on ne suit pas les règles des mots de passe ?",
+  "courte": "Non respect mot de passe sanctions"
+ },
+ "IT-003#0": {
+  "formelle": "Quelles sont les procédures d'incidents informatiques mises en place par NovaTech Solutions ?",
+  "naturelle": "Quelles sont les procédures pour gérer les problèmes d'informatique ?",
+  "courte": "Procs incidents NovaTech?"
+ },
+ "IT-003#2": {
+  "formelle": "Quels sont les étapes clés du processus de gestion des incidents selon les procédures d'incidents informatiques de NovaTech Solutions ?",
+  "naturelle": "Quelles sont les étapes pour gérer un incident informatique à NovaTech ?",
+  "courte": "Incident NovaTech étapes"
+ },
+ "IT-003#3": {
+  "formelle": "Quelles sont les attentes en matière de temps pour la résolution des incidents informatiques chez NovaTech Solutions ?",
+  "naturelle": "Quand doit-on résoudre les problèmes d'informatique chez NovaTech ?"
+ },
+ "IT-003#4": {
+  "formelle": "Quelles sont les pratiques de NovaTech Solutions pour surveiller et améliorer les procédures d'incidents informatiques ?",
+  "naturelle": "Pourquoi NovaTech surveille-t-elle les incidents informatiques ?",
+  "courte": "Suivi incidents"
+ },
+ "IT-003#5": {
+  "formelle": "Quelles sont les principales obligations des membres du service IT concernant la gestion des incidents informatiques chez NovaTech Solutions ?",
+  "naturelle": "Quelles sont les responsabilités des IT à NovaTech ?",
+  "courte": "IT obligations"
+ },
+ "IT-004#0": {
+  "formelle": "Quels sont les documents qui définissent les lignes directrices concernant le matériel informatique utilisés par les employés de NovaTech Solutions?",
+  "naturelle": "Quels règles ont-ils pour leur matériel de bureau?",
+  "courte": "Bureau règles?"
+ },
+ "IT-004#2": {
+  "formelle": "Quelle est la fréquence de remplacement des ordinateurs de bureau chez NovaTech Solutions ?",
+  "naturelle": "Combien de temps dure la durée de vie des ordi de bureau chez NovaTech ?"
+ },
+ "IT-004#3": {
+  "formelle": "Quels sont les délais d'attente attendus pour la résolution des problèmes de matériel signalés par les employés de NovaTech Solutions?",
+  "naturelle": "Combien de temps attends-t-on pour que les problèmes de matériel soient résolus?"
+ },
+ "IT-004#4": {
+  "formelle": "Quels sont les horaires de disponibilité du service de support technique ?",
+  "naturelle": "Quand le tech support est disponible ?",
+  "courte": "tech support horaires"
+ },
+ "IT-004#5": {
+  "formelle": "Dans quelle mesure cette politique du matériel informatique contribue-t-elle à garantir la productivité des employés de NovaTech Solutions?",
+  "naturelle": "Cette politique aide à faire du travail ?",
+  "courte": "Aide à travailler?"
+ },
+ "IT-005#0": {
+  "formelle": "Quels sont les principes de sécurité et d'efficacité visés par cette politique de messagerie électronique au sein de NovaTech Solutions?",
+  "naturelle": "Quelle est la politique pour la messagerie à l'entreprise?",
+  "courte": "Politique messagerie NovaTech?"
+ },
+ "IT-005#1": {
+  "formelle": "Quels sont les règles d'utilisation de l'adresse email de l'entreprise pour la correspondance professionnelle ?",
+  "naturelle": "Quelles sont les règles sur l'usage de l'adresse email de l'entreprise ?",
+  "courte": "Emploi email NovaTech ?"
+ },
+ "IT-005#3": {
+  "formelle": "Dans quelle mesure est-il important de respecter la politique de messagerie électronique de NovaTech Solutions ?",
+  "naturelle": "NovaTech a-t-il des règles pour le mail ? Quelles sont-elles ?",
+  "courte": "NovaTech mail rules?"
+ },
+ "IT-005#4": {
+  "formelle": "Quelle est la version et la date de mise en œuvre de la politique de messagerie électronique de NovaTech Solutions ?",
+  "naturelle": "Quand et quelle version est la politique de messagerie ?",
+  "courte": "Vers et date poli messagerie"
+ },
+ "IT-005#5": {
+  "formelle": "Comment la politique de messagerie électronique contribue-t-elle à la confidentialité des informations professionnelles ?",
+  "naturelle": "Politique de messagerie : comment ça protège nos infos ?",
+  "courte": "Défend infos privées"
+ },
+ "IT-006#0": {
+  "formelle": "Quels sont les objectifs spécifiques du document de sauvegarde des données pour NovaTech Solutions?",
+  "naturelle": "Pourquoi faire des sauvegardes?"
+ },
+ "IT-006#1": {
+  "formelle": "Comment sont effectuées les sauvegardes quotidiennes des données critiques à l'entreprise NovaTech Solutions ?",
+  "naturelle": "Comment sauvegardent-ils les données à NovaTech ?",
+  "courte": "Sauvegardes quotidiennes ?"
+ },
+ "IT-006#2": {
+  "formelle": "Quelles sont les directives concernant les sauvegardes hebdomadaires de NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce qu'une sauvegarde hebdomadaire chez NovaTech?",
+  "courte": "Sauvegarde hebdo NovaTech?"
+ },
+ "IT-006#3": {
+  "formelle": "Quels serveurs secondaires sont utilisés pour stocker les sauvegardes des données ?",
+  "naturelle": "Quels serveurs gère NovaTech Solutions ?",
+  "courte": "serveurs NovaTech"
+ },
+ "IT-006#5": {
+  "formelle": "À quelle fréquence sont les données du PDG sauvegardées ?",
+  "naturelle": "Les données du PDG sont-elles sauvegardées tous les jours ?",
+  "courte": "PDG sauvegardés tous les j."
+ },
+ "JUR-001#0": {
+  "formelle": "Quand a été mise à jour la dernière version de la Charte de Confidentialité de NovaTech Solutions ?",
+  "naturelle": "Quand NovaTech Solutions a-t-elle changé sa charte de confidentialité ?",
+  "courte": "Quand NovaTech ?"
+ },
+ "JUR-001#1": {
+  "formelle": "Quels sont les emplois des zones sensibles de l'entreprise NovaTech Solutions et quelles sont les mesures de protection mises en place ?",
+  "naturelle": "Quelles sont les zones sensibles chez NovaTech ?",
+  "courte": "Sécurité zones sensibles"
+ },
+ "JUR-001#2": {
+  "formelle": "Quels sont les termes précis d'un contrat de non-divulgation signé par NovaTech Solutions ?",
+  "naturelle": "Qu'est ce qu'un contrat de non-divulgation ?",
+  "courte": "Contra non-divulgation ?"
+ },
+ "JUR-001#3": {
+  "formelle": "Quels sont les rôles des employés dans le programme de formation annuel sur la sécurité des données ?",
+  "naturelle": "Qui participe à la formation sur la sécurité des données ?",
+  "courte": "Qui for ?"
+ },
+ "JUR-001#4": {
+  "formelle": "Quel système de suivi des accès aux données sensibles a été mis en place par NovaTech Solutions ?",
+  "naturelle": "Quelle mesure de protection des données ont-ils mis en place ?",
+  "courte": "Décrypte la protection NovaTech."
+ },
+ "JUR-001#5": {
+  "formelle": "Quelles sont les modifications apportées à la Charte de Confidentialité de NovaTech Solutions dans la version 2.0 mise à jour le 15 juin 2026 ?",
+  "naturelle": "Quelles améliorations apporte la Charte de Confidentialité NovaTech ?",
+  "courte": "2026 version NovaTech"
+ },
+ "JUR-002#0": {
+  "formelle": "Dans quel document est présentée la politique de conformité au RGPD pour NovaTech Solutions ?",
+  "naturelle": "Quel document contient la politique de RGPD de NovaTech ?",
+  "courte": "RGPD doc de NovaTech ?"
+ },
+ "JUR-002#1": {
+  "formelle": "Quels sont les services de NovaTech Solutions soumis à l'obligation du RGPD et comment sont-ils impliqués dans l'application du RGPD?",
+  "naturelle": "Quels services sont soumis au RGPD chez NovaTech?",
+  "courte": "RGPD entiers?"
+ },
+ "JUR-002#2": {
+  "formelle": "À quelle échelle de l'entreprise NovaTech Solutions est une formation annuelle sur le RGPD mise en place ?",
+  "naturelle": "Combien de monde fait NovaTech ses formations RGPD ?",
+  "courte": "Formation NovaTech ?"
+ },
+ "JUR-002#3": {
+  "formelle": "Quels fournisseurs de services externes ont signé des contrats de sous-traitance pour le traitement de données personnelles chez NovaTech Solutions ?",
+  "naturelle": "Quels fournisseurs de services ont des contrats chez NovaTech ?",
+  "courte": "Fournisseurs contrats données"
+ },
+ "JUR-002#4": {
+  "formelle": "Quand a été enregistrée la déclaration de traitement de données de NovaTech Solutions auprès de la CNIL ?",
+  "naturelle": "Quand NovaTech a-t-il enregistré leur déclaration auprès de la CNIL ?",
+  "courte": "Déclaration en 2015"
+ },
+ "JUR-003#0": {
+  "formelle": "À quelle date a été adopté le Code de Conduite de NovaTech Solutions ?",
+  "naturelle": "Quand est-ce que NovaTech a adopté leur code de conduite ?",
+  "courte": "Quand adopté code de conduite ?"
+ },
+ "JUR-003#1": {
+  "formelle": "Quels sont les six principes clés qui guident le comportement des employés et partenaires de NovaTech Solutions selon le Code de Conduite ?",
+  "naturelle": "Quels sont les six principes du code de conduite ?",
+  "courte": "6 principes NovaTech"
+ },
+ "JUR-003#2": {
+  "formelle": "Quels sont les principes éthiques clés que NovaTech Solutions met en avant pour ses employés et partenaires ?",
+  "naturelle": "Quels sont les principes éthiques chez NovaTech ?",
+  "courte": "Principe éthique NovaTech"
+ },
+ "JUR-003#3": {
+  "formelle": "Quel est le stade de progression du Code de Conduite chez NovaTech Solutions en termes de formation initiale ?",
+  "naturelle": "Quelle est la formation initiale obligatoire chez NovaTech Solutions ?",
+  "courte": "Quel est le C.C. ?"
+ },
+ "JUR-003#4": {
+  "formelle": "Quel système de dénonciation anonyme a été mis en place par NovaTech Solutions ?",
+  "naturelle": "Quelle démarche de dénonciation NovaTech a mise en place ?",
+  "courte": "Dénonciation NovaTech"
+ },
+ "JUR-004#0": {
+  "formelle": "Dans quel contexte s'applique cette politique de gestion des données personnelles chez NovaTech Solutions ?",
+  "naturelle": "Cette politique est utilisée chez NovaTech Solutions pour quoi ?",
+  "courte": "Pol Git data ?"
+ },
+ "JUR-004#1": {
+  "formelle": "Quelles sont les quatre catégories principales de données personnelles traitées par NovaTech Solutions ?",
+  "naturelle": "Quels types de données traite NovaTech ?",
+  "courte": "NTRS catégories"
+ },
+ "JUR-004#2": {
+  "formelle": "Quels sont les niveaux de confidentialité mis en place par NovaTech Solutions pour classer ses données personnelles ?",
+  "naturelle": "Quels sont les niveaux de privilèges chez NovaTech ?",
+  "courte": "Niveaux privilèges NovaTech"
+ },
+ "JUR-004#4": {
+  "formelle": "Quelle est la fréquence quotidienne d'enregistrement des accès aux données dans le système de log de NovaTech Solutions ?",
+  "naturelle": "Quelle fréquence traînes tes données dans le système de NovaTech ?"
+ },
+ "JUR-004#5": {
+  "formelle": "Dans quelle mesure NovaTech Solutions prévoit-il de mettre à jour sa politique de gestion des données personnelles ?",
+  "naturelle": "NovaTech change-t-il souvent sa politique de protection des données ?",
+  "courte": "NovaTech poli?"
+ },
+ "JUR-005#0": {
+  "formelle": "Quelles sont les principales responsabilités de la politique de gestion des risques juridiques de NovaTech Solutions ?",
+  "naturelle": "Qui est responsable de la politique juridique chez NovaTech ?",
+  "courte": "Qui jur ?"
+ },
+ "JUR-005#2": {
+  "formelle": "Quels sont les éléments clés d'un plan d'action pour gérer efficacement les risques prioritaires d'une entreprise ?",
+  "naturelle": "Qu'est-ce qu'un bon plan d'action pour gérer les risques ?",
+  "courte": "Plan d'action risques"
+ },
+ "JUR-005#3": {
+  "formelle": "Quels sont les services spécifiques sur lesquels la formation juridique couvre-t-elle l'employé?",
+  "naturelle": "Quels services couvre la formation juridique?",
+  "courte": "Couvre quoi la formation juridique?"
+ },
+ "JUR-005#4": {
+  "formelle": "Quel est le budget alloué pour la gestion des risques juridiques chez NovaTech Solutions ?",
+  "naturelle": "Combien NovaTech alloue-t-il pour les risques juridiques ?",
+  "courte": "200k TND"
+ },
+ "JUR-005#5": {
+  "formelle": "Pour quelles raisons NovaTech Solutions est-elleime de mettre à jour régulièrement sa politique de gestion des risques juridiques ?",
+  "naturelle": "Pourquoi NovaTech change-t-il souvent sa politique juridique ?",
+  "courte": "NovaTech change souvent sa politique juridique ?"
+ },
+ "JURR-001#0": {
+  "formelle": "Que stipule le contrat de travail standard établi par NovaTech Solutions concernant son siège social et son édition ?",
+  "naturelle": "Quand NovaTech Solutions a-t-elle créé leur contrat de travail ?",
+  "courte": "Contrat NovaTech 2026"
+ },
+ "JURR-001#1": {
+  "formelle": "Quelle est la durée minimale de contrat entre le candidat et NovaTech Solutions, en année(s) ?",
+  "naturelle": "Quelle est la durée minimale d'un contrat chez NovaTech ?",
+  "courte": "1 an"
+ },
+ "JURR-001#2": {
+  "formelle": "Quelle est la durée prévue pour la clause de non-concurrence du candidat au contrat de travail standard de NovaTech Solutions ?",
+  "naturelle": "Quelle est la période de non-concurrence pour les nouveaux employés de NovaTech ?",
+  "courte": "12 mois"
+ },
+ "JURR-001#3": {
+  "formelle": "Quels sont les critères de remboursement des frais de formation pour les employés de NovaTech Solutions ?",
+  "naturelle": "Quand rembourse NovaTech les frais de formation ?",
+  "courte": "Quand rembourse ?"
+ },
+ "JURR-001#4": {
+  "formelle": "Quelle est la durée maximale de l'indemnité de licenciement proposée par NovaTech Solutions dans son contrat de travail standard ?",
+  "naturelle": "Dans le contrat, combien d'années de salaire max on doit-on prendre en compte pour les licenciements ?",
+  "courte": "15m salaires max ?"
+ },
+ "JURR-002#0": {
+  "formelle": "Quels sont les objectifs de la politique des litiges et des contentieux de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-elle besoin d'une politique sur les litiges ?",
+  "courte": "Pol Lit cont ?"
+ },
+ "JURR-002#2": {
+  "formelle": "Quelle est la limite maximale pour les dommages-intérêts en cas de litige selon la politique des litiges et des contentieux de NovaTech Solutions ?",
+  "naturelle": "A NovaTech, combien ça va chercher en cas de litige ?",
+  "courte": "Limite dommages-intérêts NovaTech"
+ },
+ "JURR-002#3": {
+  "formelle": "Quelles sont les conséquences pour un employé qui commet une faute grave dans NovaTech Solutions ?",
+  "naturelle": "Quand commet-on une faute grave chez NovaTech ?",
+  "courte": "faute grave conséq"
+ },
+ "JURR-002#4": {
+  "formelle": "Qu'est-ce qui est soumis à un délai de 15 jours après la notification de la décision concernant la saisine d'un tribunal par NovaTech Solutions ?",
+  "naturelle": "Quand dois-je saisir le tribunal après avoir reçu la décision ?",
+  "courte": "15 jours après déc."
+ },
+ "JURR-002#5": {
+  "formelle": "Comment est établie NovaTech Solutions la responsabilité financière des parties dans l'eventuel jugement adverse ?",
+  "naturelle": "Dans quel cas NovaTech Solutions assume-t-elle les frais de justice ?",
+  "courte": "Qui assume les frais adverses ?"
+ },
+ "JURR-003#0": {
+  "formelle": "Quand entrera en vigueur la présente politique des clauses de non-concurrence au sein de l'entreprise NovaTech Solutions ?",
+  "naturelle": "Quand commence cette nouvelle politique ?"
+ },
+ "JURR-003#1": {
+  "formelle": "Quelle est la durée minimale que les employés doivent rester hors du secteur concurrent de NovaTech Solutions après la fin de leur contrat ?",
+  "naturelle": "Combien de temps après mon départ dois-je éviter de travailler dans des entreprises concurrentes ?"
+ },
+ "JURR-003#4": {
+  "formelle": "Quelle est la durée de l'indemnité de licenciement pour motif économique attribuée par NovaTech Solutions ?",
+  "naturelle": "Combien d'années de salaire reçoit-on en cas de licenciement ?",
+  "courte": "12 mois salaire"
+ },
+ "JURR-003#5": {
+  "formelle": "Quels sont les principaux objectifs de la politique des clauses de non-concurrence de NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce qu'une clause de non-concurrence ?",
+  "courte": "Quels sont les objectifs de la non-concurrence ?"
+ },
+ "JURR-004#0": {
+  "formelle": "Dans quelles conditions et auxquelles des employés NovaTech Solutions est-il proposé de suivre les procédures de résolution de conflits interne ?",
+  "naturelle": "Quand faut-il utiliser les procédures de conflits ?",
+  "courte": "Quand ?"
+ },
+ "JURR-004#2": {
+  "formelle": "Quelles sont les principales méthodes de résolution de conflits pour NovaTech Solutions ?",
+  "naturelle": "Comment NovaTech résout-ils les problèmes ?",
+  "courte": "Conflits NovaTech"
+ },
+ "JURR-004#3": {
+  "formelle": "Quelles sont les procédures de conciliation lorsqu'une partie sollicite le service ?",
+  "naturelle": "Combien de temps pour la conciliation après une demande ?",
+  "courte": "15J à demander"
+ },
+ "JURR-004#4": {
+  "formelle": "Dans quel cas NovaTech Solutions peut-il déterminer que l'indemnité de licenciement excède 10 000 TND ?",
+  "naturelle": "Quand un licenciement dépasse-t-il les 10 000 TND ?",
+  "courte": "Licenciement > 10000TND ?"
+ },
+ "JURR-004#5": {
+  "formelle": "Comment les employés de NovaTech Solutions sont-ils encouragés à résoudre les conflits potentiels ?",
+  "naturelle": "Encouragés à gérer les conflits ?",
+  "courte": "Résoudre conflits ?"
+ },
+ "RH-001#0": {
+  "formelle": "Quels sont les critères d'attribution et d'utilisation des congés payés pour les employés de NovaTech Solutions ?",
+  "naturelle": "Quels sont les règles pour les congés payés chez NovaTech ?",
+  "courte": "congés payés critères"
+ },
+ "RH-001#2": {
+  "formelle": "Quelle est la durée minimale de notification requise pour prendre des congés payés selon la politique des congés payés de NovaTech Solutions ?",
+  "naturelle": "Quand dois-je notifier pour mes congés payés ?",
+  "courte": "30 jours"
+ },
+ "RH-001#4": {
+  "formelle": "À qui est assigné le remplacement des employés pris en congé payé, en vertu de la politique de NovaTech Solutions ?",
+  "naturelle": "Qui remplace les gens en congé ?",
+  "courte": "Qui remplaçant ?"
+ },
+ "RH-001#5": {
+  "formelle": "Quand cette politique des congés payés entre-t-elle en vigueur et quelle version spécifique est-elle ?",
+  "naturelle": "Quand commence cette règle ? Quelle est la version ?",
+  "courte": "2/02/26 2.0"
+ },
+ "RH-002#1": {
+  "formelle": "Quelles sont les conditions d'admission au télétravail pour les employés de NovaTech Solutions ?",
+  "naturelle": "Pourquoi avoir au moins 15 jours avant de demander le télétravail ?"
+ },
+ "RH-002#2": {
+  "formelle": "Quels équipements fournit NovaTech Solutions à ses employés souhaitant travailler à distance ?",
+  "naturelle": "Quels équipements fournit NovaTech Solutions ?",
+  "courte": "Quels équipements ?"
+ },
+ "RH-002#3": {
+  "formelle": "Quels sont les taux de productivité observés pour les employés qui travaillent à domicile dans l'entreprise NovaTech Solutions ?",
+  "naturelle": "D'habitude, quel taux de productivité ils ont les gens qui travaillent à la maison ? À combien ça ?",
+  "courte": "travail à la maison ? 90%"
+ },
+ "RH-002#4": {
+  "formelle": "Que signifie la politique du télétravail pour NovaTech Solutions?",
+  "naturelle": "Qu'est-ce que la politique du télétravail?",
+  "courte": "Qu'est-ce que Téléréu?"
+ },
+ "RH-003#1": {
+  "formelle": "Comment sont définies les heures de travail pour les employés de NovaTech Solutions du lundi au vendredi ?",
+  "naturelle": "Quelles sont les heures d'ouverture du lundi au vendredi chez NovaTech ?",
+  "courte": "Horaires NovaTech"
+ },
+ "RH-003#3": {
+  "formelle": "Comment est structuré le rôle d'un surveillant dans le cadre de la surveillance et du suivi des horaires de travail chez NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce que le rôle d'un surveillant chez NovaTech ?",
+  "courte": "Rôle surveillant"
+ },
+ "RH-003#5": {
+  "formelle": "Dans quel contexte s'inscrit cette politique des horaires de travail au sein de NovaTech Solutions ?",
+  "naturelle": "Pourquoi cette politique existe-t-elle ?",
+  "courte": "Pourquoi horaires ?"
+ },
+ "RH-004#0": {
+  "formelle": "Quelles sont les étapes du processus de recrutement à NovaTech Solutions ?",
+  "naturelle": "Quelles étapes pour recruter ? Quels sont les critères ?",
+  "courte": "Proc proc recr"
+ },
+ "RH-004#1": {
+  "formelle": "Quelle est la durée moyenne du processus de recrutement à NovaTech Solutions ?",
+  "naturelle": "Combien de temps dure généralement le recrutement chez NovaTech ?",
+  "courte": "Recrutement dur ?"
+ },
+ "RH-004#2": {
+  "formelle": "Quelles sont les deux phases clés du processus d'évaluation des candidats chez NovaTech Solutions ?",
+  "naturelle": "Quels sont les deux entretiens obligatoires pour recruter chez NovaTech ?",
+  "courte": "2 ent rets"
+ },
+ "RH-004#4": {
+  "formelle": "Quels sont les objectifs de la formation initiale de 5 jours pour les nouveaux embauchés ?",
+  "naturelle": "Qu'est-ce qu'on apprend dans la formation initiale ?",
+  "courte": "Forme 5jours"
+ },
+ "RH-004#5": {
+  "formelle": "Quelles sont les conditions de la période de probation pour les nouveaux employés de NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce qu'une probation chez NovaTech ?",
+  "courte": "Probation NovaTech"
+ },
+ "RH-005#0": {
+  "formelle": "Quels sont les objectifs de la politique de formation chez NovaTech Solutions ?",
+  "naturelle": "D'où vient l'idée de formation chez NovaTech ?",
+  "courte": "Forme NovaTech ?"
+ },
+ "RH-005#1": {
+  "formelle": "Quel est le montant total prévu pour la formation des employés de NovaTech Solutions chaque année ?",
+  "naturelle": "Combien NovaTech alloue-t-il chaque année à la formation ?",
+  "courte": "10% salaire"
+ },
+ "RH-005#2": {
+  "formelle": "Quelle est la durée recommandée par NovaTech Solutions pour la formation annuelle d'un employé ?",
+  "naturelle": "Quelle est la formation obligatoire par an chez NovaTech ?",
+  "courte": "NovaTech annee 40h"
+ },
+ "RH-005#3": {
+  "formelle": "Quels sont les critères d'identification des formateurs interne de NovaTech Solutions ?",
+  "naturelle": "Qui décide qui est un formateur chez NovaTech ?",
+  "courte": "Formateurs ? Choix"
+ },
+ "RH-005#5": {
+  "formelle": "Quels sont les résultats attendus de la formation et comment seront-ils évalués ?",
+  "naturelle": "Quels résultats attendez-vous des formations ?",
+  "courte": "Formations évaluées ?"
+ },
+ "RH-006#0": {
+  "formelle": "Quels sont les objectifs de la politique des absences de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-il besoin d'une politique des absences ?",
+  "courte": "Quoi ?"
+ },
+ "RH-006#1": {
+  "formelle": "Quel est le nombre maximal d'absences par an auxquelles chaque employé de NovaTech Solutions est autorisé?",
+  "naturelle": "Combien d'absences max par an autorisées aux employés NovaTech Solutions?"
+ },
+ "RH-006#2": {
+  "formelle": "Quelle est la procédure d'information à suivre pour les absences prises avec antériorité ?",
+  "naturelle": "Quand dois-je prévenir mon superviseur si je prends une absence ?",
+  "courte": "15d av?"
+ },
+ "RH-006#4": {
+  "formelle": "Quels sont les moyens par lesquels NovaTech Solutions maintient l'efficacité de l'entreprise en cas d'absence de ses employés ?",
+  "naturelle": "Comment NovaTech garde l'entreprise en marche quand quelqu'un est absent ?",
+  "courte": "Remplacement NovaTech"
+ },
+ "RH-006#5": {
+  "formelle": "Quelles sont les conditions d'assurance maladie pour les employés de NovaTech Solutions ?",
+  "naturelle": "Quelles sont les conditions pour bénéficier de l'assurance santé ?",
+  "courte": "Assurance maladie conditions"
+ },
+ "RH-007#0": {
+  "formelle": "Dans quelle version de la politique des remboursements est la présente politique établie ?",
+  "naturelle": "Quelle version de la politique des remboursements est mise en place ?",
+  "courte": "Quelle ver. poli. rem. ?"
+ },
+ "RH-007#2": {
+  "formelle": "Quels sont les délais et les formats attendus pour fournir les justificatifs pour les frais engagés par les employés de NovaTech Solutions ?",
+  "naturelle": "Quand et comment payer mes frais ?"
+ },
+ "RH-007#3": {
+  "formelle": "Quelle est la politique concernant le remboursement des frais de transport pour les employés de NovaTech Solutions ?",
+  "naturelle": "Comment remboursent-ils les frais de transport ?",
+  "courte": "remboursement pas"
+ },
+ "RH-007#4": {
+  "formelle": "Quel pourcentage de mes frais de formation est-il prévu de voir remboursé ?",
+  "naturelle": "Combien de frais de formation peuvent-ils être remboursés ?"
+ },
+ "RH-007#5": {
+  "naturelle": "Qu'est-ce qu'une politique de remboursement?",
+  "courte": "Politique remboursement"
+ },
+ "RH-008#0": {
+  "formelle": "Quelle est la principale finalité de la politique de sécurité informatique de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-elle besoin de cette politique ?",
+  "courte": "Pourquoi sec ?"
+ },
+ "RH-008#1": {
+  "formelle": "Quelle est la durée minimale recommandée pour la modification des mots de passe par les employés de NovaTech Solutions?",
+  "naturelle": "Combien de temps on doit changer son mot de passe? "
+ },
+ "RH-008#3": {
+  "formelle": "Quels sont les objectifs de la formation sur la sécurité informatique destinée aux employés de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech organise-t-il cette formation sur la sécurité ?",
+  "courte": "Pourquoi NovaTech forme-t-il ses employés ?"
+ },
+ "RH-008#4": {
+  "formelle": "Quelle section de la politique de sécurité informatique souligne l'importance de son évaluation régulière et de sa mise à jour ?",
+  "naturelle": "La politique revient-elle souvent ?",
+  "courte": "Régulièrement mise à jour ?"
+ },
+ "RHC-001#0": {
+  "formelle": "Quand est-ce que la nouvelle grille des salaires de NovaTech Solutions est-elle effective ?",
+  "naturelle": "Quand commence la nouvelle grille des salaires ?",
+  "courte": "grille 15mars"
+ },
+ "RHC-001#2": {
+  "formelle": "Quand et comment NovaTech Solutions ajuste-t-il ses salaires ?",
+  "naturelle": "Quand sont les ajustements de salaires chez NovaTech ?"
+ },
+ "RHC-001#3": {
+  "formelle": "Quelle est la composition de la prime annuelle offerte aux employés de NovaTech Solutions ?",
+  "naturelle": "Quelle prime reçoit-on chaque année ?",
+  "courte": "prime annee"
+ },
+ "RHC-001#4": {
+  "formelle": "Quels sont les cinq niveaux de salaire de NovaTech Solutions et comment sont-ils définis ?",
+  "naturelle": "Quels sont les niveaux de salaire chez NovaTech ?",
+  "courte": "Niveaux salaires NovaTech"
+ },
+ "RHC-001#5": {
+  "formelle": "Quels sont les critères utilisés pour calculer les ajustements et les primes dans la grille des salaires de NovaTech Solutions ?",
+  "naturelle": "Pourquoi on calcule les primes selon la grille ?",
+  "courte": "Quand prime ?"
+ },
+ "RHC-002#0": {
+  "formelle": "Pourquoi NovaTech Solutions a-t-il développé cette politique des primes ?",
+  "naturelle": "Pourquoi NovaTech Solutions prime-t-il ses employés ?",
+  "courte": "Qu'est-ce que NovaTech Solutions a créé pour ses employés ?"
+ },
+ "RHC-002#2": {
+  "formelle": "Pourquoi NovaTech Solutions offre-t-elle une prime de présence aux employés ?",
+  "naturelle": "Pourquoi NovaTech donne-t-elle une prime aux employés qui sont régulièrement présents ?",
+  "courte": "Présence prime"
+ },
+ "RHC-002#3": {
+  "formelle": "À quelle fréquence NovaTech Solutions distribue-t-elle sa prime de fin d'année?",
+  "naturelle": "Quand on reçoit la prime?"
+ },
+ "RHC-002#5": {
+  "formelle": "Quand a été établie la politique des primes de NovaTech Solutions ?",
+  "naturelle": "Quand est-ce que NovaTech a mis en place leur politique de primes ?",
+  "courte": "quand primes ?"
+ },
+ "RHC-003#0": {
+  "formelle": "Dans quelles circonstances sont-elles évaluées les performances des employés à NovaTech Solutions ?",
+  "naturelle": "Quand évalue-t-on les employés à NovaTech ?",
+  "courte": "Quand évalues-tu ?"
+ },
+ "RHC-003#1": {
+  "formelle": "Quelle est la fréquence des évaluations de performance de l'entreprise NovaTech Solutions ?",
+  "naturelle": "Quand se font les évaluations de NovaTech ? Quelle est leur fréquence ?",
+  "courte": "Freq eval NovaTech ?"
+ },
+ "RHC-003#2": {
+  "formelle": "Quels sont les quatre critères utilisés pour évaluer les performances des employés de NovaTech Solutions ?",
+  "naturelle": "Quels critères utilisent-ils pour noter les employés à NovaTech ?",
+  "courte": "Quatres critères"
+ },
+ "RHC-003#4": {
+  "formelle": "Quel plan d'action sera élaboré pour les évaluations de niveau faible, et comment cela sera-t-il suivi ?",
+  "naturelle": "Quand on donne à quelqu'un un avis faible, comment ça se passe ? Qu'est-ce que le plan d'action ?",
+  "courte": "Niveau faible plan"
+ },
+ "RHC-003#5": {
+  "formelle": "Quels sont les aspects essentiels de la culture d'excellence chez NovaTech Solutions ?",
+  "naturelle": "Qu'est-ce qui distingue la culture chez NovaTech ?",
+  "courte": "Culture NovaTech?"
+ },
+ "RHC-004#0": {
+  "formelle": "Quels sont les principaux objectifs des procédures disciplinaires de NovaTech Solutions ?",
+  "naturelle": "Pourquoi NovaTech a-t-il besoin de procédures disciplinaires ?",
+  "courte": "Qn tsps?"
+ },
+ "RHC-004#1": {
+  "formelle": "Qui est la personne chargée de piloter les procédures disciplinaires chez NovaTech Solutions ?",
+  "naturelle": "Qui est responsable des avertissements ?",
+  "courte": "Sonia HR"
+ },
+ "RHC-004#2": {
+  "formelle": "Quelles sont les conséquences pour un employé reçus avec un premier avertissement ?",
+  "naturelle": "Quand un employé reçoit un avertissement ?"
+ },
+ "RHC-004#4": {
+  "formelle": "Quelles sont les conséquences d'un licenciement pour un employé de NovaTech Solutions ?",
+  "naturelle": "Quand une personne est licenciée à NovaTech ?",
+  "courte": "Quand licènes ?"
+ },
+ "RHC-004#5": {
+  "formelle": "Quels sont les délais de notification prévus pour les notifications d'avertissement dans les procédures disciplinaires de NovaTech Solutions ?",
+  "naturelle": "Quels délais dans NovaTech pour avertir après une erreur ?",
+  "courte": "15d NovaTech"
+ },
+ "RHC-005#0": {
+  "formelle": "Quelles sont les conditions pour bénéficier des congés non payés selon la politique des congés non payés de NovaTech Solutions ?",
+  "naturelle": "Quels sont les droits des employés en matière de congés non payés ?",
+  "courte": "Quels sont les congés non payés ?"
+ },
+ "RHC-005#1": {
+  "formelle": "Quelle est la durée annuelle d'accord pour les congés non payés pour les employés de NovaTech Solutions ?",
+  "naturelle": "Combien de jours de congés non payés sont accordés par an aux employés ?",
+  "courte": "5 jours congés non payés"
+ },
+ "RHC-005#2": {
+  "formelle": "À quel taux sont-ils convertis les congés non payés en indemnité?",
+  "naturelle": "Quel taux pour les congés non payés?",
+  "courte": "Taux congés à indemnité?"
+ },
+ "RHC-005#4": {
+  "formelle": "Quelles sont les limites concernant la conversion ou le transfert de congés non payés en jours complets ?",
+  "naturelle": "Combien de congés non payés peut-on convertir ?",
+  "courte": "10 jours limités"
+ },
+ "RHC-005#5": {
+  "formelle": "Quelle est la politique concernant la modification ou l'interprétation de cette politique des congés non payés au sein de NovaTech Solutions?",
+  "naturelle": "Quand on modifie quoi que ce soit sur nos congés?",
+  "courte": "Modif congés?"
+ }
+}

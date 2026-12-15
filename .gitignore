@@ -224,3 +224,4 @@ node_modules/
 .env
 
 qdrant_storage/
+models/reranker-finetuned/

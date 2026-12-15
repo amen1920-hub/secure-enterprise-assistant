@@ -55,7 +55,7 @@ Plus de détails dans [`docs/architecture.md`](docs/architecture.md), [`docs/rol
 | MCP | SDK Python `mcp` |
 | Backend | FastAPI, JWT, bcrypt |
 | Interface | React (Vite), servie par nginx |
-| Modèle entraîné | Routeur d'intentions (régression logistique sur embeddings) |
+| Modèles entraînés | Routeur d'intentions (régression logistique sur embeddings) ; reranker fine-tuné (expérience, voir plus bas) |
 
 ## Rôles et permissions
 
@@ -253,6 +253,64 @@ python scripts/eval_end_to_end.py
 
 `eval_end_to_end.py` enregistre les réponses du LLM dans `evaluation/end_to_end_raw.json` et ne repose pas les questions déjà présentes. **Après tout changement de prompt ou de modèle, supprimez ce fichier** avant de relancer.
 
+## Fine-tuning du reranker
+
+**Objectif.** Améliorer le reranker (`cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`) avec des exemples de pertinence propres à l'entreprise, et comparer le résultat au reranker de base.
+
+**Données** (`scripts/build_finetune_data.py`). Pour chaque passage d'entraînement, `qwen2.5:3b` écrit 3 questions (formelle, naturelle, courte sans accents). Chaque question est associée à son passage (positif) et à 3 négatifs : 2 proches par BM25 et 1 de la même section de document.
+
+| | Nombre |
+|---|---|
+| Passages en vigueur | 217 |
+| Passages réservés au test (contiennent le fait d'une question d'évaluation) | 47 |
+| Passages utilisés pour l'entraînement | 170 |
+| Questions générées | 485 (167 formelles, 168 naturelles, 150 courtes) |
+| Entraînement / validation | 437 / 48 |
+
+Pour éviter toute fuite, les 47 passages réservés n'apparaissent jamais dans l'entraînement (ni comme positifs, ni comme négatifs), et aucune des 72 questions d'évaluation n'a servi à entraîner.
+
+**Entraînement** (`scripts/train_reranker.py`). Perte d'entropie croisée sur chaque groupe (1 positif + 3 négatifs), 3 époques, taux d'apprentissage 2e-5, table de mots figée, CPU, 27,6 minutes. Le meilleur modèle selon la validation (époque 1) est enregistré dans `models/reranker-finetuned` (dossier non versionné car trop volumineux, environ 0,5 Go ; il se régénère avec les scripts ci-dessous).
+
+| Validation (48 questions, groupes de 4 passages) | Précision@1 | MRR |
+|---|---|---|
+| Reranker de base | 72,9 % | 0,845 |
+| Après l'époque 1 (modèle conservé) | 89,6 % | 0,948 |
+| Après l'époque 2 | 89,6 % | 0,948 |
+| Après l'époque 3 | 87,5 % | 0,938 |
+
+Le gain apparaît dès la première époque. Ensuite la perte d'entraînement continue de baisser alors que la validation stagne : début de surapprentissage.
+
+**Comparaison sur le vrai test** (`scripts/compare_reranker.py`). Les deux modèles reclassent les mêmes 20 candidats de la recherche hybride, sur les 39 questions avec réponse, avec le même critère « passage pertinent » que plus haut.
+
+| Variante | R@1 | R@3 | R@5 | R@10 | MRR |
+|---|---|---|---|---|---|
+| Hybride sans reranker | 74,4 % | 92,3 % | 92,3 % | 94,9 % | 0,825 |
+| Reranker de base | **87,2 %** | 92,3 % | 92,3 % | 92,3 % | **0,897** |
+| Reranker fine-tuné | 84,6 % | 92,3 % | 92,3 % | 94,9 % | 0,885 |
+
+Par type (MRR) : simple 1,000 (base) contre 0,967 (fine-tuné) ; version 1,000 contre 1,000 ; informelle 0,667 contre 0,681.
+
+**Conclusion.** Le fine-tuning n'apporte pas d'amélioration mesurable : 37 questions sur 39 sont inchangées, une est mieux classée (E022, « mainten'nce qd? », du rang absent au rang 6) et une est moins bien classée (E017, du rang 1 au rang 3). Avec 39 questions, une question vaut 2,6 points : l'écart est du bruit. Le reranker de base reste donc celui du projet.
+
+**Pourquoi le gain de validation ne se retrouve pas sur le test :**
+
+- Le reranker de base est déjà excellent sur les questions bien formulées et les questions de version (100 % au rang 1), il n'y a presque rien à gagner.
+- Les groupes de validation sont plus faciles que la recherche réelle : leurs négatifs sont choisis par BM25, alors que le test mêle 20 candidats souvent issus du même document.
+- Les questions d'entraînement sont synthétiques, écrites par un petit modèle de 3 milliards de paramètres, et certaines questions courtes sont ambiguës (« 30 jours »).
+- Les échecs restants sur les questions informelles (E030, E032) viennent de la recherche des candidats et non du reclassement : le bon passage n'est pas dans les candidats que le reranker reçoit.
+
+**Pistes pour une seconde itération :** négatifs difficiles issus de la recherche hybride elle-même, questions générées par un modèle plus grand, jeu d'évaluation plus large pour détecter de petits gains.
+
+Pour reproduire :
+
+```powershell
+python scripts/build_finetune_data.py
+python scripts/train_reranker.py
+python scripts/compare_reranker.py
+```
+
+Ces trois scripts demandent beaucoup de mémoire vive ; pour l'entraînement, arrêtez Ollama et Docker, puis relancez-les pour la comparaison.
+
 ## Sécurité
 
 - Authentification par jeton JWT, mots de passe hachés avec bcrypt.
@@ -267,12 +325,13 @@ python scripts/eval_end_to_end.py
 - **Petit modèle local** (`qwen2.5:3b`) : il produit encore quelques réponses incomplètes ou des refus à tort, surtout sur les questions informelles (9/12).
 - **Jeu d'évaluation modeste** : 72 questions, dont 39 avec réponse pour la recherche ; un écart de quelques questions entre deux lancements est du bruit (le même prompt a donné 30/38 puis 33/38).
 - **Seuil de refus** : entre 0 et 0,50, il change au plus une question ; la protection vient surtout du filtrage par rôle et de la règle de citation.
+- **Fine-tuning du reranker sans gain mesurable** : malgré un bon résultat sur la validation synthétique, aucune amélioration sur les 39 questions réelles ; le reranker de base est conservé.
 - **Temps de réponse** de plusieurs secondes sur CPU, à cause de l'exécution locale du LLM et du reranker.
 - Les comptes de démonstration et leurs mots de passe sont publics : ils ne doivent pas être utilisés en production.
 
 ## Pistes d'amélioration
 
 - Modèle de génération plus grand ou quantifié sur GPU.
-- Affiner le reranker avec des exemples de pertinence propres à l'entreprise.
+- Seconde itération du fine-tuning du reranker avec des négatifs difficiles et des questions mieux générées.
 - Jeu d'évaluation plus large, avec relecture humaine des réponses.
 - Authentification d'entreprise (SSO) à la place des comptes locaux.

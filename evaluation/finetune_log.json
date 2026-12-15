@@ -1,0 +1,37 @@
+{
+ "config": {
+  "base": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "out": "C:\\Games\\secure-enterprise-assistant\\models\\reranker-finetuned",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 4,
+  "max_len": 320,
+  "graine": 7
+ },
+ "avant": {
+  "precision_1": 0.7291666666666666,
+  "mrr": 0.8454861111111112
+ },
+ "epoques": [
+  {
+   "precision_1": 0.8958333333333334,
+   "mrr": 0.9479166666666666,
+   "epoque": 1,
+   "perte_moyenne": 0.48697629287649263
+  },
+  {
+   "precision_1": 0.8958333333333334,
+   "mrr": 0.9479166666666666,
+   "epoque": 2,
+   "perte_moyenne": 0.20951328233284647
+  },
+  {
+   "precision_1": 0.875,
+   "mrr": 0.9375,
+   "epoque": 3,
+   "perte_moyenne": 0.13892557784304865
+  }
+ ],
+ "meilleure_epoque": 1,
+ "duree_minutes": 27.586007293333328
+}
