@@ -1,9 +1,9 @@
 {
  "0.0": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 8,
-   "fausses": 9,
+   "bonnes": 34,
+   "refus_tort": 2,
+   "fausses": 2,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -11,25 +11,12 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
-    "E030",
-    "E032",
-    "E037"
+    "E030"
    ],
    "fausses": [
-    "E001",
     "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023",
-    "E029"
+    "E032"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -37,9 +24,9 @@
  },
  "0.3": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 8,
-   "fausses": 9,
+   "bonnes": 34,
+   "refus_tort": 3,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -47,25 +34,12 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
     "E030",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023",
-    "E029"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -73,9 +47,9 @@
  },
  "0.35": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 8,
-   "fausses": 9,
+   "bonnes": 34,
+   "refus_tort": 3,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -83,25 +57,12 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
     "E030",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023",
-    "E029"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -109,9 +70,9 @@
  },
  "0.4": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 8,
-   "fausses": 9,
+   "bonnes": 34,
+   "refus_tort": 3,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -119,25 +80,12 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
     "E030",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023",
-    "E029"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -145,9 +93,9 @@
  },
  "0.45": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 8,
-   "fausses": 9,
+   "bonnes": 34,
+   "refus_tort": 3,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -155,25 +103,12 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
     "E030",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023",
-    "E029"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -181,9 +116,9 @@
  },
  "0.5": {
   "compte": {
-   "bonnes": 21,
-   "refus_tort": 9,
-   "fausses": 8,
+   "bonnes": 33,
+   "refus_tort": 4,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -191,25 +126,13 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
-    "E026",
-    "E027",
     "E029",
     "E030",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []
@@ -217,9 +140,9 @@
  },
  "0.56": {
   "compte": {
-   "bonnes": 18,
-   "refus_tort": 12,
-   "fausses": 8,
+   "bonnes": 30,
+   "refus_tort": 7,
+   "fausses": 1,
    "manuelles": 1,
    "refus_ok": 33,
    "donnees_tort": 0,
@@ -227,28 +150,16 @@
   },
   "detail": {
    "refus_tort": [
-    "E004",
-    "E010",
     "E017",
     "E022",
     "E024",
-    "E026",
-    "E027",
     "E029",
     "E030",
     "E031",
-    "E032",
-    "E037"
+    "E032"
    ],
    "fausses": [
-    "E001",
-    "E011",
-    "E012",
-    "E015",
-    "E019",
-    "E020",
-    "E021",
-    "E023"
+    "E011"
    ],
    "donnees_tort": [],
    "fuites": []

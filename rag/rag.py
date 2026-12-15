@@ -130,7 +130,7 @@ Réponds à la question en français, uniquement à partir des sources ci-dessou
 Règles :
 - N'utilise que les informations présentes dans les sources.
 - Cite chaque information avec le numéro de sa source, par exemple [1].
-- Quand une source contient un chiffre, un montant, un délai ou un pourcentage, recopie-le exactement dans ta réponse, avant le numéro de source.
+
 - Si les sources ne contiennent pas la réponse, réponds exactement : {REFUS}
 
 SOURCES :

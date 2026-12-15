@@ -1,0 +1,257 @@
+{
+ "0.0": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 8,
+   "fausses": 9,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023",
+    "E029"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.3": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 8,
+   "fausses": 9,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023",
+    "E029"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.35": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 8,
+   "fausses": 9,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023",
+    "E029"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.4": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 8,
+   "fausses": 9,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023",
+    "E029"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.45": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 8,
+   "fausses": 9,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023",
+    "E029"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.5": {
+  "compte": {
+   "bonnes": 21,
+   "refus_tort": 9,
+   "fausses": 8,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E026",
+    "E027",
+    "E029",
+    "E030",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ },
+ "0.56": {
+  "compte": {
+   "bonnes": 18,
+   "refus_tort": 12,
+   "fausses": 8,
+   "manuelles": 1,
+   "refus_ok": 33,
+   "donnees_tort": 0,
+   "fuites": 0
+  },
+  "detail": {
+   "refus_tort": [
+    "E004",
+    "E010",
+    "E017",
+    "E022",
+    "E024",
+    "E026",
+    "E027",
+    "E029",
+    "E030",
+    "E031",
+    "E032",
+    "E037"
+   ],
+   "fausses": [
+    "E001",
+    "E011",
+    "E012",
+    "E015",
+    "E019",
+    "E020",
+    "E021",
+    "E023"
+   ],
+   "donnees_tort": [],
+   "fuites": []
+  }
+ }
+}
