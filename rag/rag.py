@@ -20,7 +20,7 @@ LLM_MODEL = "qwen2.5:3b"
 EMBED_MODEL = "bge-m3"
 RERANK_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
 REFUS = "Je n'ai pas trouvé cette information dans les documents disponibles."
-SEUIL = 0.55
+SEUIL = 0.50
 ROLES = ["employe", "manager", "rh", "finance", "admin"]
 
 client = QdrantClient(url=QDRANT_URL)
