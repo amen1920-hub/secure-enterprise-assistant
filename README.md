@@ -9,9 +9,9 @@ Projet du cours AI Engineering, sujet 5 : *Secure Enterprise Knowledge Assistant
 - **Ingestion** de 45 documents Markdown avec métadonnées (département, confidentialité, rôles autorisés, version, statut) et mises à jour incrémentales par empreinte (hash) : ajout, modification et suppression détectés automatiquement.
 - **Contrôle d'accès par rôle** (employé, manager, RH, finance, admin) appliqué **avant** la récupération : le LLM ne voit jamais un document interdit.
 - **Gestion des versions** : seule la version en vigueur d'un document est utilisée pour répondre.
-- **Recherche hybride** (vectorielle bge-m3 + BM25, fusion RRF) suivie d'un **reranker** (cross-encoder).
+- **Recherche hybride** (vectorielle bge-m3 + BM25, fusion RRF). Un **reranker** (cross-encoder) est disponible dans le code (`retrieve_reranked`) et évalué, mais il n'est pas activé dans le parcours par défaut : il améliore le premier rang de 13 points mais ajoute environ une seconde par question.
 - **Agent LangGraph** : vérification du rôle, routeur d'intentions (recherche, permissions, métadonnées), refus hors sujet, vérification des citations.
-- **Serveur MCP** avec 3 outils et un client de démonstration.
+- **Serveur MCP** avec 3 outils et un client de démonstration. Il expose les mêmes fonctions de `tools.py` que l'agent appelle directement : l'agent ne passe pas par le protocole MCP, qui sert aux clients externes.
 - **API FastAPI** avec authentification JWT, **interface React**, déploiement **Docker**.
 - **Évaluation chiffrée** : 72 questions, Recall@k, MRR, refus, qualité de bout en bout, fuites d'accès.
 
@@ -22,12 +22,13 @@ flowchart TD
     U[Utilisateur avec un rôle] --> UI[Interface web React]
     UI --> API[API FastAPI + authentification JWT]
     API --> AG[Agent LangGraph]
-    AG --> MCP[Outils : search_documents, get_user_permissions, get_document_metadata]
-    MCP --> F[Filtre par rôle et par version]
+    AG --> T[Fonctions d'accès contrôlé : tools.py]
+    MCP[Serveur MCP + client de démonstration] --> T
+    T --> F[Filtre par rôle et par version]
     F --> DB[(Qdrant : vecteurs + métadonnées)]
     DB --> H[Recherche hybride : vectorielle + BM25, fusion RRF]
-    H --> RR[Reranker]
-    RR --> LLM[LLM Ollama qwen2.5:3b]
+    H --> LLM[LLM Ollama qwen2.5:3b]
+    H -.-> RR[Reranker optionnel, évalué]
     LLM --> R[Réponse avec citations]
     R --> UI
 ```
@@ -36,7 +37,7 @@ Flux d'une question :
 
 1. L'utilisateur se connecte ; l'API lit son rôle dans le jeton JWT.
 2. L'agent route la question (recherche, permissions ou métadonnées).
-3. La recherche ne porte que sur les documents autorisés et en vigueur.
+3. La recherche ne porte que sur les documents autorisés et en vigueur (recherche hybride, sans reranker par défaut).
 4. Si le meilleur score est sous le seuil de refus, l'assistant refuse sans appeler le LLM.
 5. Sinon, le LLM répond uniquement à partir des passages retrouvés et cite ses sources.
 6. Une réponse sans citation est transformée en refus.
@@ -290,7 +291,7 @@ Le gain apparaît dès la première époque. Ensuite la perte d'entraînement co
 
 Par type (MRR) : simple 1,000 (base) contre 0,967 (fine-tuné) ; version 1,000 contre 1,000 ; informelle 0,667 contre 0,681.
 
-**Conclusion.** Le fine-tuning n'apporte pas d'amélioration mesurable : 37 questions sur 39 sont inchangées, une est mieux classée (E022, « mainten'nce qd? », du rang absent au rang 6) et une est moins bien classée (E017, du rang 1 au rang 3). Avec 39 questions, une question vaut 2,6 points : l'écart est du bruit. Le reranker de base reste donc celui du projet.
+**Conclusion.** Le fine-tuning n'apporte pas d'amélioration mesurable : 37 questions sur 39 sont inchangées, une est mieux classée (E022, « mainten'nce qd? », du rang absent au rang 6) et une est moins bien classée (E017, du rang 1 au rang 3). Avec 39 questions, une question vaut 2,6 points : l'écart est du bruit. Le reranker de base reste donc le seul retenu (il n'est d'ailleurs pas activé par défaut dans l'agent).
 
 **Pourquoi le gain de validation ne se retrouve pas sur le test :**
 
